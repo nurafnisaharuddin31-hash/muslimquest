@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#102f29">
+    <meta name="description" content="MuslimQuest — belajar Islam melalui materi, kuis, dan tantangan interaktif.">
+
+    <title>MuslimQuest - Learn, Explore, Grow</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon" aria-label="MuslimQuest">✦</div>
+            <div>
+                <h2>MuslimQuest</h2>
+                <span>Learn • Explore • Grow</span>
+            </div>
+        </div>
+
+        <nav class="navigation">
+
+            <p class="nav-label">MENU UTAMA</p>
+
+            <a href="#dashboard" class="nav-link active" data-nav="dashboard">
+                <span aria-hidden="true">⌂</span> Dashboard
+            </a>
+
+            <a href="#belajar" class="nav-link" data-nav="learning">
+                <span aria-hidden="true">▤</span> Belajar Islam
+            </a>
+
+            <a href="#kuis" class="nav-link" data-nav="quiz">
+                <span aria-hidden="true">✧</span> Kuis Islami
+            </a>
+
+            <a href="#tantangan" class="nav-link" data-nav="challenges">
+                <span aria-hidden="true">◷</span> Tantangan
+            </a>
+
+            <p class="nav-label">AKUN</p>
+
+            <a href="#profil" class="nav-link" data-nav="profile">
+                <span aria-hidden="true">◎</span> Profil Saya
+            </a>
+
+            <a href="#pengaturan" class="nav-link" data-nav="settings">
+                <span aria-hidden="true">⚙️</span> Pengaturan
+            </a>
+
+        </nav>
+
+        <div class="sidebar-footer">
+            <p>MuslimQuest v1.0</p>
+            <span>Belajar dengan penuh makna.</span>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div>
+                <p class="date">RUANG BELAJAR DIGITAL</p>
+                <h2>Dashboard</h2>
+            </div>
+
+            <div class="user-profile">
+                <div class="avatar">U</div>
+                <div>
+                    <strong>Pengguna</strong>
+                    <span>Pembelajar MuslimQuest</span>
+                </div>
+            </div>
+
+        </header>
+
+
+        <!-- WELCOME -->
+        <section class="welcome-section">
+
+            <div>
+                <span class="welcome-label">✦ &nbsp; SELAMAT DATANG DI DUNIA BELAJAR</span>
+
+                <h1>Assalamu'alaikum, <em>Questers!</em></h1>
+
+                <p>
+                    Setiap langkah kecil dalam belajar
+                    adalah awal dari perubahan yang baik.
+                </p>
+            </div>
+
+            <div class="welcome-decoration" aria-hidden="true"><span>✦</span><strong>MQ</strong><small>LEARN • PLAY • GROW</small></div>
+
+        </section>
+
+
+        <!-- PROGRESS -->
+        <section class="progress-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Perjalanan Belajarmu</h2>
+                    <p>Terus berkembang setiap hari.</p>
+                </div>
+
+            </div>
+
+            <div class="progress-cards-grid">
+
+                <!-- KARTU XP -->
+                <div class="progress-card">
+                    <div class="xp-total-display">
+                        <span>Total XP terkumpul</span>
+                        <strong id="total-xp-value">0 XP</strong>
+                    </div>
+
+                    <p>XP akan terus bertambah setiap kali kamu menyelesaikan aktivitas belajar baru.</p>
+                </div>
+
+                <!-- KARTU TPI POINT -->
+                <div class="tpi-card">
+                    <div class="tpi-card-heading">
+                        <span class="tpi-coin" aria-hidden="true">✦</span>
+                        <strong>TPI Point</strong>
+                    <span class="tpi-full-name">Tantangan dan Pencapaian Islami</span>
+                    </div>
+
+                    <div class="tpi-total">
+                        <span id="tpi-point-total">0</span> TP
+                    </div>
+
+                    <p>Poin dari aktivitas belajar yang telah diselesaikan.</p>
+                    <div class="tpi-note">TPI Point terpisah dari XP.</div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LEARNING MENU -->
+        <section class="learning-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Mulai Petualangan</h2>
+                    <p>Pilih misi, kumpulkan pengalaman, dan temukan ilmu baru setiap hari.</p>
+                </div>
+            </div>
+
+
+            <div class="learning-grid">
+
+                <article class="learning-card"
+                id="learning-card"
+                style="cursor: pointer;">
+
+                    <div class="card-icon green"><span>01</span><b>✧</b></div>
+
+                    <span class="card-category">PEMBELAJARAN</span>
+
+                    <h3>Belajar Islam</h3>
+
+                    <p>
+                        Pelajari dasar-dasar Islam melalui
+                        materi yang mudah dipahami.
+                    </p>
+
+                    <a href="#" class="card-link"
+                    id="open-learning">
+                    </a>
+
+                </article>
+
+
+                <article class="learning-card">
+
+                    <div class="card-icon gold"><span>02</span><b>✦</b></div>
+
+                    <span class="card-category">PERMAINAN</span>
+
+                    <h3>Kuis Islami</h3>
+
+                    <p>
+                        Uji pengetahuanmu melalui
+                        pertanyaan seputar Islam.
+                    </p>
+
+                    <a href="#" class="card-link"
+                     id="start-quiz"> 
+                         Mulai kuis →
+                    </a>
+
+                </article>
+
+
+                <article class="learning-card">
+
+                    <div class="card-icon blue"><span>03</span><b>★</b></div>
+
+                    <span class="card-category">MISI HARIAN</span>
+
+                    <h3>Tantangan</h3>
+
+                    <p>
+                        Selesaikan aktivitas positif
+                        dan bangun kebiasaan baik.
+                    </p>
+
+                    <a href="#" class="card-link" id="open-challenges">
+                        Lihat tantangan →
+                    </a>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="main-footer">
+            MuslimQuest © 2026
+            <span>Belajar • Bertumbuh • Bermakna</span>
+        </footer>
+
+    </main>
+
+    <!-- HALAMAN TANTANGAN DAN PENCAPAIAN ISLAMI -->
+    <div id="challenge-modal" class="learning-modal" style="display: none;">
+        <div class="learning-modal-content challenge-modal-content">
+            <div class="learning-modal-header">
+                <div>
+                    <span class="card-category">MUSLIMQUEST • MISI HARIAN</span>
+                    <h2>Tantangan dan Pencapaian Islami</h2>
+                    <p>Selesaikan kegiatan sederhana untuk membangun kebiasaan baik.</p>
+                </div>
+                <button id="close-challenges" type="button" aria-label="Tutup tantangan">✕</button>
+            </div>
+
+            <div class="challenge-intro">
+                <div class="challenge-intro-icon" aria-hidden="true">✦</div>
+                <div>
+                    <span class="challenge-kicker">MISI KEBAIKAN</span>
+                    <strong>Tantangan hari ini</strong>
+                    <p>Centang setiap kegiatan setelah kamu benar-benar melakukannya.</p>
+                </div>
+            </div>
+
+            <div class="challenge-list">
+                <label class="challenge-item">
+                    <input type="checkbox" class="challenge-check">
+                    <span>
+                        <strong>Mulai dengan doa</strong>
+                        <small>Biasakan membaca doa sebelum memulai belajar atau kegiatan.</small>
+                    </span>
+                </label>
+
+                <label class="challenge-item">
+                    <input type="checkbox" class="challenge-check">
+                    <span>
+                        <strong>Membaca Al-Qur'an</strong>
+                        <small>Sisihkan waktu untuk membaca Al-Qur'an sesuai kemampuan.</small>
+                    </span>
+                </label>
+
+                <label class="challenge-item">
+                    <input type="checkbox" class="challenge-check">
+                    <span>
+                        <strong>Berbuat baik</strong>
+                        <small>Lakukan satu kebaikan kepada keluarga, teman, atau orang sekitar.</small>
+                    </span>
+                </label>
+            </div>
+
+            <div class="challenge-reward">
+                <div class="challenge-reward-medal" aria-hidden="true">🏆</div>
+                <div>
+                    <strong>Hadiah penyelesaian</strong>
+                    <span>+30 XP dan +10 TPI Point</span>
+                    <small>Hadiah diberikan satu kali untuk rangkaian tantangan ini.</small>
+                </div>
+            </div>
+
+            <p id="challenge-status" class="challenge-status" aria-live="polite">0 dari 3 kegiatan selesai.</p>
+            <button id="complete-challenges" class="challenge-complete-button" type="button" disabled>
+                Selesaikan Tantangan
+            </button>
+        </div>
+    </div>
+
+    <!-- HALAMAN BELAJAR ISLAM -->
+<div id="learning-modal" class="learning-modal" style="display: none;">
+    <div class="learning-modal-content">
+
+        <div class="learning-modal-header">
+            <div>
+                <span class="card-category">MUSLIM QUEST</span>
+                <h2>Ruang Belajar Islam</h2>
+                <p>Belajar Islam selangkah demi selangkah.</p>
+            </div>
+
+            <button id="close-learning" type="button">
+                ✕
+            </button>
+        </div>
+
+        <div class="learning-progress">
+            <div class="learning-progress-fill"
+                 id="learning-progress-fill"></div>
+        </div>
+
+        <p id="lesson-counter">Bab 1 dari 8</p>
+
+        <div id="learning-content">
+            <h3>Dasar-Dasar Islam</h3>
+            <p>
+                Selamat datang di Ruang Belajar Islam.
+                Mari mulai perjalanan mempelajari dasar-dasar Islam.
+            </p>
+        </div>
+
+        <div class="learning-navigation">
+            <button id="previous-lesson" type="button">
+                Sebelumnya
+            </button>
+
+            <button id="next-lesson" type="button">
+                Berikutnya
+            </button>
+        </div>
+
+        <button id="finish-learning" type="button"
+                style="display: none;">
+            Tandai Materi Selesai
+        </button>
+
+    </div>
+</div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
